@@ -1,0 +1,420 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f5efe5;
+    color: #594b3e;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.hidden {
+    display: none !important;
+}
+
+
+/* =========================
+   SAMPUL PEMBUKA
+========================= */
+
+.opening {
+    min-height: 100vh;
+    min-height: 100svh;
+    background: #f1e6d6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    padding: 35px 20px;
+    overflow: hidden;
+}
+
+.cover-content {
+    max-width: 420px;
+    width: 100%;
+}
+
+.small-title {
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #a38a6e;
+    margin-bottom: 20px;
+}
+
+.cover-decoration {
+    position: absolute;
+    top: 35px;
+    left: 35px;
+    font-size: 35px;
+    color: #b49a7c;
+}
+
+.polaroid {
+    background: #fffdf8;
+    padding: 12px 12px 24px;
+    box-shadow: 0 8px 22px rgba(87, 66, 43, 0.13);
+    text-align: center;
+}
+
+.polaroid img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+.polaroid p {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    margin-top: 13px;
+    color: #89745d;
+    font-size: 15px;
+}
+
+.cover-polaroid {
+    width: 235px;
+    margin: 0 auto 28px;
+    transform: rotate(-3deg);
+}
+
+.cover-polaroid img {
+    height: 245px;
+    object-fit: cover;
+}
+
+.cover-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    line-height: 1.25;
+    color: #6f5842;
+}
+
+.cover-description {
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 15px auto 25px;
+    max-width: 290px;
+    color: #8b7966;
+}
+
+.main-button {
+    background: #806a51;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background: #66533f;
+    transform: translateY(-2px);
+}
+
+.cover-bottom {
+    position: absolute;
+    bottom: 25px;
+    font-size: 11px;
+    color: #a38a6e;
+    letter-spacing: 1px;
+}
+
+
+/* =========================
+   HALAMAN UTAMA
+========================= */
+
+.page {
+    display: none;
+    min-height: 100vh;
+    padding: 35px 18px;
+    max-width: 760px;
+    margin: auto;
+}
+
+.page.active {
+    display: block;
+}
+
+
+/* =========================
+   DASHBOARD
+========================= */
+
+.dashboard-header {
+    text-align: center;
+    padding: 35px 10px 30px;
+}
+
+.dashboard-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: #70583f;
+}
+
+.dashboard-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: 19px;
+    margin-top: 8px;
+}
+
+.date-text {
+    font-size: 12px;
+    color: #a18b74;
+    margin-top: 12px;
+}
+
+.content-card {
+    background: #fffaf2;
+    padding: 27px;
+    border-radius: 5px;
+    margin-bottom: 22px;
+    border: 1px solid #e8dccb;
+    box-shadow: 0 5px 18px rgba(100, 78, 52, 0.05);
+}
+
+.section-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #a38a6e;
+    margin-bottom: 13px;
+}
+
+.content-card h2,
+.memory-menu h2 {
+    font-family: 'Playfair Display', serif;
+    color: #70583f;
+    font-size: 23px;
+    margin-bottom: 16px;
+}
+
+.content-card p:not(.section-label) {
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 12px;
+    color: #796957;
+}
+
+.letter-card {
+    background: #f0e5d5;
+}
+
+.letter-sign {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    padding-top: 10px;
+    color: #8a7055 !important;
+}
+
+
+/* =========================
+   MENU KENANGAN
+========================= */
+
+.memory-menu {
+    background: #e8d9c5;
+    border: 1px solid #d8c5ab;
+    padding: 25px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 30px;
+}
+
+.memory-menu:hover {
+    background: #e1cfb8;
+    transform: translateY(-3px);
+}
+
+.memory-menu h2 {
+    margin-bottom: 8px;
+}
+
+.memory-menu p:not(.section-label) {
+    font-size: 12px;
+    line-height: 1.7;
+    color: #806d58;
+}
+
+.memory-arrow {
+    font-size: 30px;
+    color: #806a51;
+    margin-left: 12px;
+}
+
+
+/* =========================
+   HALAMAN KENANG-KENANGAN
+========================= */
+
+.memory-header {
+    text-align: center;
+    padding: 30px 0;
+}
+
+.memory-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    color: #70583f;
+    margin-bottom: 10px;
+}
+
+.memory-header p:not(.small-title) {
+    font-size: 13px;
+    color: #98836b;
+}
+
+
+/* GALERI FOTO */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px 18px;
+    margin-top: 20px;
+}
+
+.photo-card {
+    text-align: center;
+    min-width: 0;
+}
+
+.photo-card .polaroid {
+    margin-bottom: 17px;
+    padding: 10px 10px 22px;
+}
+
+/* FOTO PORTRAIT UTUH */
+
+.photo-card .polaroid img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    object-fit: contain;
+    background: #f5efe5;
+}
+
+.photo-card:nth-child(odd) .polaroid {
+    transform: rotate(-2deg);
+}
+
+.photo-card:nth-child(even) .polaroid {
+    transform: rotate(2deg);
+}
+
+.photo-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    color: #70583f;
+    margin-bottom: 9px;
+}
+
+.photo-card > p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: #897863;
+}
+
+
+/* =========================
+   TOMBOL KEMBALI
+========================= */
+
+.back-button {
+    display: block;
+    margin: 35px auto 0;
+    padding: 13px 24px;
+    border: 1px solid #b9a489;
+    background: transparent;
+    color: #70583f;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    background: #e8d9c5;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    padding: 35px 10px 15px;
+    font-size: 11px;
+    color: #a18b74;
+    letter-spacing: 1px;
+}
+
+
+/* =========================
+   TAMPILAN HP
+========================= */
+
+@media (max-width: 480px) {
+
+    .cover-content h1 {
+        font-size: 33px;
+    }
+
+    .dashboard-header h1 {
+        font-size: 32px;
+    }
+
+    .dashboard-header h2 {
+        font-size: 17px;
+    }
+
+    .page {
+        padding: 22px 16px;
+    }
+
+    .content-card {
+        padding: 22px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px 12px;
+    }
+
+    .photo-card .polaroid {
+        padding: 8px 8px 18px;
+    }
+
+    .photo-card .polaroid img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 3 / 4;
+        object-fit: contain;
+    }
+
+    .photo-card h3 {
+        font-size: 15px;
+    }
+
+    .photo-card > p {
+        font-size: 11px;
+    }
+
+    .memory-header h1 {
+        font-size: 29px;
+    }
+
+}
